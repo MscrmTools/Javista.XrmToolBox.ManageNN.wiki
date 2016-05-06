@@ -10,10 +10,16 @@ You now have to determine what attribute you want to use to map with existing re
 
 [[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/ImportExportNN_1.png]]
 
+# Select a separator
+
+By default, comma is used to separate left and right values of the relationship. But you can choose to change the separator to one of the following value : comma, semicolon, pipe or tab. You can change this value in the right part of the menubar.
+
+[[ https://raw.githubusercontent.com/wiki/MscrmTools/XrmToolBox/Images/ImportExportNN_2.png]]
+
 # Import relationships
 
-To import NN relationships, prepare a csv (separator : coma) file without header.
-Each line contains two data separated by a coma: First entity data and Second Entity data
+To import NN relationships, prepare a csv or txt file without header (the separator depends on the configuration set in the previous part).
+Each line contains two data splitted by the separator: First entity data and Second Entity data
 
 Example:
 
